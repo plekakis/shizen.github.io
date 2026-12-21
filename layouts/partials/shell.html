@@ -1,42 +1,19 @@
-<!doctype html>
-<html lang="en-GB"><meta charset="utf-8">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ .Title }} | {{ site.Title }}</title>
-<link rel="stylesheet" href="/style.css">
-<body>
-{{ $d := site.Data.dojo }}
-<header><a class="brand" href="/"><span lang="ja">自然</span> {{ site.Title }}</a>
-<nav>{{ range slice "Training" "Instructor" "Bujinkan" "Events" "Gallery" "Contact" }}<a href="/{{ lower . }}.html">{{ . }}</a>{{ end }}</nav></header>
-<main>
-{{ if .IsHome }}
-<section class="hero">
-<div><small>武神館 &nbsp; / &nbsp; SHIZEN DOJO</small><h1>{{ .Title }}</h1><p>{{ .Params.intro }}</p><a class="action" href="/contact.html">Try a free class →</a></div>
-<img src="/media/{{ $d.hero }}" alt="Shizen Dojo demonstration at Over Carnival">
-</section>
-{{ else }}<h1>{{ .Title }}</h1>{{ end }}
-{{ if or .IsHome (eq .RelPermalink "/training.html") }}
-<section class="times">{{ range $d.classes }}
-<a href="{{ .map }}"><strong>{{ .day }} <em>{{ .time }}</em></strong>{{ .venue }} ↗
-{{ if not $.IsHome }}<br>{{ .address }}<br>{{ .room }}{{ end }}</a>{{ end }}</section>
-{{ if not .IsHome }}<p>{{ $d.fees }}</p>{{ end }}
+<title>{{ .Title }}</title>
+{{ range slice "sites" "social-icons" "main_style" "font" "site-settings" "titles" "controls" }}
+<link rel="stylesheet" href="/css/{{ . }}.css">
 {{ end }}
-<article>
-{{ if eq .RelPermalink "/bujinkan.html" }}<nav>{{ range slice "Toshitsugu Takamatsu" "Masaaki Hatsumi" "Tetsuji Ishizuka" }}<a href="/{{ urlize . }}.html">{{ . }} →</a>{{ end }}</nav>{{ end }}
-{{ .Content }}
-{{ if eq .Section "events" }}
-{{ range .RegularPages.ByDate }}<h2>{{ .Title }}</h2><strong>{{ .Params.when }}</strong>{{ .Content }}{{ else }}<p>No upcoming seminars listed. <a href="/training.html">View weekly classes →</a></p>{{ end }}
-{{ end }}
-{{ if eq .RelPermalink "/contact.html" }}
-<p><a class="action" href="mailto:{{ $d.email }}">{{ $d.email }}</a> &nbsp; <a href="https://wa.me/44{{ substr (replace $d.phone " " "") 1 }}">WhatsApp · {{ $d.phone }}</a></p>
-<h2>Student registration</h2><a href="{{ $d.portal }}">Open the student portal →</a>
-{{ end }}
-</article>
-{{ if and .IsPage .File }}
-{{ range index site.Data.albums .File.ContentBaseName }}
-{{ if eq $.RelPermalink "/gallery.html" }}<h2>{{ .title }}</h2>{{ end }}
-<section class="photos">{{ range $i, $pic := .photos }}<a href="/media/{{ $pic }}"><img loading="lazy" src="/media/{{ $pic }}" alt="{{ $.Title }} photograph {{ add $i 1 }}"></a>{{ end }}</section>
-{{ end }}{{ end }}
-</main>
-<footer><nav><a href="mailto:{{ $d.email }}">{{ $d.email }}</a><a href="tel:{{ replace $d.phone " " "" }}">{{ $d.phone }}</a><a href="{{ $d.portal }}">Student portal ↗</a></nav>
-<nav>{{ range site.Data.documents }}<a href="/media/{{ .pdf }}">{{ .name }}</a>{{ end }}</nav></footer>
+<script defer src="/controls.js"></script>
+</head>
+<body class="{{ .Params.bodyclass }} fade-in">
+<div class="wrapper">
+{{ partial "header.html" . }}
+<div class="main-wrap">{{ .Content }}</div>
+{{ partial "footer.html" . }}
+</div>
+{{ partial "mobile.html" . }}
 </body></html>

@@ -1,23 +1,14 @@
 # Bujinkan Shizen Dojo
 
-Run these commands from the directory containing config.toml. Tested with Hugo 0.111.3. No external theme, npm or database required.
+This is a standalone Hugo project for the domain root. Extract into a fresh directory to avoid loading templates from the earlier design. Use Hugo 0.172.4.
 
-    hugo server --disableFastRender
-
-Visit http://localhost:1313/ and edit a Markdown file to see the change. Use hugo server -D to preview drafts. The preview folder contains two local screenshots.
+From this directory, run `hugo server` and open http://localhost:1313/. If you keep the Windows executable in a hugo subdirectory, run `.\hugo\hugo.exe server`. Build with `hugo` and publish only public/.
 
 ## Editing
 
-- content/_index.md controls the homepage title, introduction and first-class text. Keep the YAML between the two lines of three hyphens.
-- content/*.md contains pages. Preserve the url fields for existing links and the filenames for photo collections.
-- data/dojo.yaml holds venues, fees, phone, portal and hero filename. Keep phone in UK local format with initial 0. Update the hero alt text in layouts/partials/shell.html when replacing the photo.
-- Copy content/events/example.md under another name in that folder. Set date to the publication date and when to the displayed seminar date. Set expiryDate including the time zone or remove it. Set draft to false. Events disappear on the first rebuild after expiry. The list shows the full Markdown body.
-- Add photos to static/media and add filenames to data/albums.json in display order. Use commas between entries. Each photo opens at full size. Gallery labels and group order live in the same file.
-- Policies live in static/media. Replace a PDF using its existing filename to keep both the footer and corresponding page working.
-- static/style.css contains colours at the top and mobile rules at the end. layouts/partials/shell.html contains shared markup. The small entry templates cover both newer and older Hugo layout conventions.
-
-## Publishing
-
-Run hugo --minify and upload only the contents of public/ to the web root. Serve from the domain root, with HTTPS. Generate into a fresh empty directory for each deployment so deleted files do not persist. For a different hostname change baseURL in config.toml.
-
-This is a starter. Home, training and contact copy has been shortened. Review the imported biographies and Bujinkan text, prices, photos and policies before launch. Existing public Weebly photographs and documents are local copies. Check permissions and metadata before republishing. The contact page links directly to Jotform. No Weebly scripts or generated imagery are used.
+- content/_index.md is the homepage. Each other .md file corresponds to the original .html URL. Preserve the front matter and edit text between the HTML tags. The HTML in Markdown retains the original formatting. Only use trusted content.
+- layouts/partials/header.html, mobile.html and footer.html hold the shared banner, desktop and mobile menus and footer. Update both menus when changing navigation.
+- Training times appear in the shared footer and training page, as on the source site. Edit both when they change.
+- static/media contains the photographs, logos, QR image and policy PDFs. data/slides.json lists slideshow filenames in order.
+- static/css contains the original style rules and fonts plus local controls. static/controls.js handles menus, slides and lightboxes.
+- The maps use the same coordinates directly through Google Maps. YouTube embeds, social links and the Jotform portal need internet access. Weebly account and tracking scripts are omitted. Confirm rights to self-host the original theme and fonts before publishing.

@@ -1,3 +1,15 @@
+# Hugo generated files
 /public/
-/resources/
+/resources/_gen/
 .hugo_build.lock
+
+# Local Hugo executable
+/hugo/
+
+# Editor files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

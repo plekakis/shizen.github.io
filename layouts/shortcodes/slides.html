@@ -1,0 +1,5 @@
+{{ $photos := index hugo.Data.slides (.Get 0) }}
+<div class="slides">
+<div class="stage"><img src="/media/{{ index $photos 0 }}" alt=""><button aria-label="Previous">‹</button><button aria-label="Next">›</button></div>
+<div class="thumbs">{{ range $i,$p := $photos }}<button aria-label="Photo {{ add $i 1 }}"><img loading="lazy" src="/media/{{ $p }}" alt=""></button>{{ end }}</div>
+</div>

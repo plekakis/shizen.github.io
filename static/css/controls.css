@@ -1,0 +1,19 @@
+.desktop-nav .has-submenu{position:relative}
+.desktop-nav .wsite-menu-wrap{position:absolute;left:0;min-width:210px;background:#000;text-align:left;z-index:20}
+.desktop-nav li:hover>.wsite-menu-wrap,.desktop-nav li:focus-within>.wsite-menu-wrap{display:block!important}
+.desktop-nav .wsite-menu li,.desktop-nav .wsite-menu li a{display:block}
+.desktop-nav .wsite-menu li a{font:12px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.05em;padding:10px;color:#aaa}
+.desktop-nav .wsite-menu li a:hover{color:white}
+.slides{margin:10px auto;max-width:100%;overflow:hidden}
+.stage{position:relative}
+.stage img{display:block;width:100%;max-height:80vh;object-fit:contain}
+.slides button{cursor:pointer;background:transparent;padding:0;border:none}
+.stage button{position:absolute;top:45%;left:0;color:white;background:#0008;font:32px/40px Arial;width:36px}
+.stage button:last-child{left:auto;right:0}
+.thumbs{display:flex;gap:5px;overflow:auto;padding:5px 0}
+.thumbs img{width:55px;height:45px;object-fit:cover;display:block;max-width:none}
+.thumbs button{opacity:.6;flex:none}
+.thumbs button[aria-current=true],.thumbs button:hover{opacity:1}
+dialog{margin:auto;border:0;padding:10px;max-width:90vw;text-align:center}
+dialog::backdrop{background:#000b}
+dialog>button{position:absolute;top:0;right:0;background:#111;color:white;cursor:pointer;border:none;font-size:24px;width:32px}

@@ -1,0 +1,4 @@
+baseURL = "https://www.shizen-dojo.com/"
+title = "Bujinkan Shizen Dojo"
+languageCode = "en-GB"
+disableKinds = ["RSS", "taxonomy", "term"]

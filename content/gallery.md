@@ -1,5 +1,6 @@
 ---
 title: "Gallery - Bujinkan Shizen Dojo"
+description: "See photos of training, our trips to Japan and the martial arts demonstration at Over Carnival."
 url: /gallery.html
 bodyclass: "no-header-page wsite-page-gallery wsite-theme-dark"
 ---
@@ -48,3 +49,4 @@ bodyclass: "no-header-page wsite-page-gallery wsite-theme-dark"
 </div>
 </div>
 </div>
+

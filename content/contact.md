@@ -1,5 +1,6 @@
 ---
 title: "Contact - Bujinkan Shizen Dojo"
+description: "Ask about your first class in Impington or Cambridge by email, phone or WhatsApp. Find registration information and club policies."
 url: /contact.html
 bodyclass: "no-header-page wsite-page-contact wsite-theme-dark"
 ---
@@ -44,3 +45,4 @@ bodyclass: "no-header-page wsite-page-contact wsite-theme-dark"
 </div>
 </div>
 </div>
+

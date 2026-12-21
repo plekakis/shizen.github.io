@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ .Title }}</title>
+{{ partial "seo.html" . }}
 {{ range slice "sites" "social-icons" "main_style" "font" "site-settings" "titles" "controls" }}
 <link rel="stylesheet" href="/css/{{ . }}.css">
 {{ end }}
@@ -11,9 +11,9 @@
 </head>
 <body class="{{ .Params.bodyclass }} fade-in">
 <div class="wrapper">
-{{ partial "header.html" . }}
-<div class="main-wrap">{{ .Content }}</div>
-{{ partial "footer.html" . }}
+{{ partial "links.html" (partial "header.html" .) }}
+<div class="main-wrap">{{ partial "links.html" (.Content) }}</div>
+{{ partial "links.html" (partial "footer.html" .) }}
 </div>
-{{ partial "mobile.html" . }}
+{{ partial "links.html" (partial "mobile.html" .) }}
 </body></html>

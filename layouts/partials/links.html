@@ -1,0 +1,4 @@
+{{- /* Cloudflare Pages redirects .html URLs. Hugo's local server keeps the extension. */ -}}
+{{- if hugo.IsServer -}}{{ . | safeHTML }}{{- else -}}
+{{- replaceRE `href="(/[a-z0-9-]+)\.html"` `href="$1"` . | safeHTML -}}
+{{- end -}}

@@ -1,5 +1,6 @@
 ---
 title: "Events - Bujinkan Shizen Dojo"
+description: "Check upcoming Bujinkan seminars and events hosted by Shizen Dojo in the Cambridge area."
 url: /events.html
 bodyclass: "no-header-page wsite-page-events wsite-theme-dark"
 ---
@@ -10,7 +11,7 @@ bodyclass: "no-header-page wsite-page-events wsite-theme-dark"
 <div class="container">
 <div class="wsite-section-elements">
 <div id="576479374664830443"><div><div class="platform-element-contents" data-platform-element-id="367329698330093151-3.0.0" id="element-3307d54e-2901-49ba-94f4-eeadb0a19cc8">
-<h1 class="default-font default-transform large">Hosted Events &amp; Seminars</h1>
+<h1 class="default-font default-transform large">EVENTS</h1>
 </div>
 <div style="clear:both;"></div></div></div>
 <div class="paragraph"><font color="#3f3f3f">Find below events &amp; seminars hosted by the Bujinkan Shizen Dojo.</font></div>
@@ -22,3 +23,4 @@ bodyclass: "no-header-page wsite-page-events wsite-theme-dark"
 </div>
 </div>
 </div>
+

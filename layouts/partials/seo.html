@@ -1,0 +1,22 @@
+{{ $url := strings.TrimSuffix ".html" .Permalink }}
+<title>{{ .Title }}</title>
+<link rel="canonical" href="{{ $url }}">
+{{ with .Description }}<meta name="description" content="{{ . }}">{{ end }}
+{{ if .IsHome }}
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SportsOrganization",
+  "name":"Bujinkan Shizen Dojo",
+  "url":"https://www.shizen-dojo.com/",
+  "sport":"Bujinkan Budo Taijutsu",
+  "telephone":"+447475917074",
+  "email":"info@shizen-dojo.com",
+  "sameAs":["https://www.instagram.com/bujinkanshizendojo/","https://www.facebook.com/p/Bujinkan-Shizen-Dojo-61555746197412"],
+  "location":[
+    {"@type":"Place","name":"Impington Sports Centre","address":"New Road, Impington, Cambridge CB24 9LX, UK"},
+    {"@type":"Place","name":"North Cambridge Academy","address":"Arbury Road, Cambridge CB4 2JF, UK"}
+  ]
+}
+</script>
+{{ end }}

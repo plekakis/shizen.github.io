@@ -1,0 +1,5 @@
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{{ range .Site.Pages }}{{ if or .IsHome .IsPage }}
+<url><loc>{{ strings.TrimSuffix ".html" .Permalink }}</loc></url>
+{{ end }}{{ end }}
+</urlset>

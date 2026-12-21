@@ -1,5 +1,6 @@
 ---
-title: "Instructor - Bujinkan Shizen Dojo"
+title: "Instructor | Bujinkan Shizen Dojo Cambridge"
+description: "Meet the lead instructor at Bujinkan Shizen Dojo in Cambridge & Impington."
 url: /instructor.html
 bodyclass: "no-header-page wsite-page-instructor wsite-theme-dark"
 ---
@@ -23,3 +24,4 @@ bodyclass: "no-header-page wsite-page-instructor wsite-theme-dark"
 </div>
 </div>
 </div>
+
